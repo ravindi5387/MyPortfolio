@@ -1,0 +1,6 @@
+export const experience = [
+  { role: 'IT Trainee', company: 'OREL IT (Pvt) Ltd', date: 'Jan 2024 – Aug 2024', type: 'Professional experience', points: ['Worked within a professional development team.', 'Assisted in developing and maintaining web applications.', 'Worked with HTML, CSS, JavaScript, PHP and MySQL; used GitHub for source control.', 'Participated in Agile meetings and strengthened collaboration and communication skills.'] },
+  { role: 'Technical Article Writer', company: 'Medium.com', date: 'Ongoing', type: 'Writing', points: ['Write technical articles about software engineering and programming.', 'Explain concepts in a structured, practical way for learners and developers.', 'Research emerging technologies and create reader-friendly technical content.'] },
+  { role: 'Project experience', company: 'Auspify Technologies · Verdant', date: 'Oct 2026 – Present', type: 'Project association', points: ['Associated with the Verdant full-stack e-commerce project.'] },
+  { role: 'Project experience', company: 'ArithMatrix Technologies · Connectly', date: 'Sep – Oct 2026', type: 'Project association', points: ['Associated with the Connectly full-stack social platform project.'] },
+]
