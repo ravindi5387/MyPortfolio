@@ -1,7 +1,7 @@
 export interface PortfolioProject {
   slug: string
   title: string
-  period: string
+  period?: string
   description: string
   contribution: string
   technologies: string[]
@@ -9,11 +9,15 @@ export interface PortfolioProject {
   /** Optional real screenshot stored in public/, e.g. /images/projects/verdant.png */
   image?: string
   imageAlt?: string
-  imageKind?: 'site' | 'concept'
+  imageKind?: 'site' | 'concept' | 'screenshot'
+  category?: string
+  details?: string
+  features?: string[]
 }
 
 // Add new work here. Descriptions and technology lists are based on the CV and project notes.
 export const portfolioProjects: PortfolioProject[] = [
+  { slug: 'ai-powered-telegram-chatbot-automation', title: 'AI-Powered Telegram Chatbot Automation', description: 'An n8n workflow that connects Telegram messages to an AI Agent powered by Groq, with Simple Memory for conversational context and automated replies.', contribution: 'Workflow automation project', technologies: ['n8n', 'Telegram Bot API', 'AI Agent', 'Groq', 'Simple Memory', 'Workflow Automation', 'API Integration'], image: '/images/projects/telegram-ai-chatbot.png', imageAlt: 'n8n workflow screenshot showing Telegram Trigger connected to a Groq-powered AI Agent with Simple Memory and Telegram response delivery', imageKind: 'screenshot', category: 'AI & Automation', details: 'Developed an AI-powered Telegram chatbot using n8n workflow automation. The workflow connects incoming Telegram messages to an AI Agent, processes user input, and generates responses using the Groq AI model. Simple Memory maintains conversational context for more natural interactions.', features: ['Telegram chatbot integration', 'Automated incoming message processing', 'AI-generated conversational responses', 'Groq language model integration', 'Conversational memory with Simple Memory', 'Automated Telegram response delivery'] },
   { slug: 'verdant', title: 'Verdant — Everyday, Elevated', period: 'October 2026 – Present', description: 'A full-stack e-commerce platform focused on delivering an elevated online shopping experience.', contribution: 'Project experience with Auspify Technologies', technologies: [], repo: 'verdant', image: '/images/projects/verdant.png', imageAlt: 'Verdant online shopping interface concept', imageKind: 'concept' },
   { slug: 'apparelflow-gatekeeper', title: 'ApparelFlow Gatekeeper', period: 'October 2026', description: 'A production verification and quality control system built to support production checks.', contribution: 'Project', technologies: [], repo: 'apparelflow-gatekeeper', image: '/images/projects/apparelflow-gatekeeper.png', imageAlt: 'ApparelFlow quality control dashboard concept', imageKind: 'concept' },
   { slug: 'connectly', title: 'Connectly', period: 'September – October 2026', description: 'A full-stack social media platform.', contribution: 'Project experience with ArithMatrix Technologies', technologies: [], repo: 'connectly', image: '/images/projects/connectly.png', imageAlt: 'Connectly social platform interface concept', imageKind: 'concept' },
