@@ -5,6 +5,7 @@ export const profile = {
   email: 'ravindisandali5387@gmail.com',
   phone: '075 847 1381',
   github: 'https://github.com/ravindi5387',
+  website: 'https://ravindi-professional-portfolio.vercel.app',
   linkedin: 'https://www.linkedin.com/in/ravindisandali5387/',
   cv: '/ravindi-sandali-perera-cv.pdf',
   intro: 'Software Engineer passionate about Full-Stack Development, UI/UX Design and Artificial Intelligence. I build meaningful digital experiences by combining technology, creativity and innovation.',
