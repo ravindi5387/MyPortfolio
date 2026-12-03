@@ -1,7 +1,7 @@
 # Ravindi Sandali Perera — Professional Portfolio
 
-**Live website:** [ravindi-professional-portfolio.vercel.app](https://ravindi-professional-portfolio.vercel.app)  
-**GitHub:** [github.com/ravindi5387/MyPortfolio](https://github.com/ravindi5387/MyPortfolio)
+- **Live website:** [ravindi-professional-portfolio.vercel.app](https://ravindi-professional-portfolio.vercel.app)
+- **GitHub:** [github.com/ravindi5387/MyPortfolio](https://github.com/ravindi5387/MyPortfolio)
 
 ## About
 
@@ -14,7 +14,7 @@ A responsive portfolio for Ravindi Sandali Perera, a Software Engineering underg
 - Searchable project cards with category filtering and project details
 - Project images, technology badges, and GitHub links where a repository is available
 - Downloadable CV and contact form that opens an email draft
-- Public GitHub repository data fetched without a private API token
+- GitHub profile and project repository links where available
 
 ## Featured project
 
@@ -51,4 +51,4 @@ Project visuals are in `public/images/projects/`. The SPHEREx and Telegram workf
 
 ## Security
 
-Environment files, Vercel local configuration, dependencies, and build output are excluded through `.gitignore`. The site’s GitHub repository integration uses the public GitHub API and does not require a private token.
+No API keys are required for the portfolio site. Environment files, Vercel local configuration, dependencies, and build output are excluded through `.gitignore`.
